@@ -1,4 +1,3 @@
-version: "3.9"
 services:
   dots-dev:
     image: ubuntu:24.04

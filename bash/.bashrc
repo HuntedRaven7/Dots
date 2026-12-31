@@ -10,20 +10,20 @@ HISTCONTROL=ignoreboth:erasedups
 shopt -s histappend
 
 # Aliases
-alias ls='eza --icons' 2>/dev/null || alias ls='ls --color=auto'
+command -v eza >/dev/null 2>&1 && alias ls='eza --icons' || alias ls='ls --color=auto'
 alias ll='ls -la'
 alias la='ls -A'
 alias grep='grep --color=auto'
-alias cat='bat --paging=never' 2>/dev/null || true
+command -v bat >/dev/null 2>&1 && alias cat='bat --paging=never'
 alias g='git'
 alias dc='docker compose'
 
+export PATH="/opt/homebrew/bin:/home/linuxbrew/.linuxbrew/bin:$HOME/.local/bin:$HOME/bin:$PATH"
+
 # Tools
-eval "$(starship init bash)" 2>/dev/null || true
-eval "$(zoxide init bash)" 2>/dev/null || true
-eval "$(atuin init bash)" 2>/dev/null || true
+command -v starship >/dev/null 2>&1 && eval "$(starship init bash)"
+command -v zoxide >/dev/null 2>&1 && eval "$(zoxide init bash)"
+command -v atuin >/dev/null 2>&1 && eval "$(atuin init bash)"
 [ -f /usr/share/doc/fzf/examples/key-bindings.bash ] && source /usr/share/doc/fzf/examples/key-bindings.bash
 [ -f /usr/share/bash-completion/bash_completion ] && source /usr/share/bash-completion/bash_completion
 
-# PATH
-export PATH="/opt/homebrew/bin:/home/linuxbrew/.linuxbrew/bin:$HOME/.local/bin:$HOME/bin:$PATH"

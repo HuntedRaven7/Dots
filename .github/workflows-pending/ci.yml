@@ -1,0 +1,13 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install validators
+        run: sudo apt-get update && sudo apt-get install -y stow zsh lua5.4 shellcheck
+      - name: Validate syntax and placement
+        run: bash scripts/validate.sh
+      - name: Shellcheck
+        run: shellcheck install.sh scripts/*.sh
