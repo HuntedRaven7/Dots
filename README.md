@@ -11,3 +11,6 @@ My Dotfiles safe from others opinions.
 
 ## Stow
 Packages are stow-compatible: `stow -t ~ bash zsh ghostty voxtype nvim herdr herdr-app zed btop git mise starship`
+
+## Setup
+`just setup-all` — brew bundle, stow, Lima, Flatpaks, t3code, Kiro, and GNOME keybinds.

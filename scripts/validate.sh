@@ -44,4 +44,5 @@ if command -v stow >/dev/null 2>&1; then
   stow -n -t "$tmp" bash zsh ghostty voxtype nvim herdr herdr-app zed btop git mise starship
   rm -rf "$tmp"
 fi
+grep -q "^setup-all:" Justfile
 echo "validate ok"
