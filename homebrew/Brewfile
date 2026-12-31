@@ -1,4 +1,5 @@
 tap "HuntedRaven7/tap"
+tap "fluxcd/tap"
 # Homebrew bundle for "dots" - agentic + CLI tooling
 
 # Core
@@ -51,7 +52,6 @@ brew "gemini-cli"
 brew "gh"
 brew "lazygit"
 brew "lazydocker"
-brew "delta"
 brew "tig"
 brew "httpie"
 brew "just"
@@ -78,10 +78,6 @@ brew "kubestellar"
 
 
 # Rust replacements for coreutils
-brew "ripgrep"
-brew "fd"
-brew "bat"
-brew "eza"
 brew "sd"
 brew "procs"
 brew "dust"
@@ -90,8 +86,6 @@ brew "tokei"
 brew "hyperfine"
 brew "bottom"
 brew "git-delta"
-brew "zoxide"
-brew "starship"
 brew "tealdeer"
 
 brew "atuin"
@@ -102,9 +96,5 @@ brew "fastfetch"
 brew "cowsay"
 brew "figlet"
 brew "lolcat"
-brew "tokei"
-brew "duf"
-brew "dust"
-brew "procs"
 brew "gping"
 brew "bandwhich"

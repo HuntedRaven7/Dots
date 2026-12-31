@@ -6,7 +6,8 @@ My Dotfiles safe from others opinions.
 - `lima/docker.yaml` - Lima VM config for Docker
 - `docker/docker-compose.yml` - dev container
 - `bash/.bashrc`, `zsh/.zshrc` - shell configs
+- `mise/.config/mise/config.toml`, `starship/.config/starship.toml` - tool configs
 - `install.sh` - bootstrap
 
 ## Stow
-Packages are stow-compatible: `stow -t ~ bash zsh ghostty`
+Packages are stow-compatible: `stow -t ~ bash zsh ghostty voxtype nvim herdr herdr-app zed btop git mise starship`
