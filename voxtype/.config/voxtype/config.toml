@@ -1,2 +1,8 @@
 [hotkey]
 enabled = false
+
+[output]
+mode = "type"
+
+[whisper]
+model = "base.en"
