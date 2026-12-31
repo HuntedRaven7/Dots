@@ -1,0 +1,110 @@
+tap "HuntedRaven7/tap"
+# Homebrew bundle for "dots" - agentic + CLI tooling
+
+# Core
+brew "git"
+brew "stow"
+brew "curl"
+brew "wget"
+brew "jq"
+brew "yq"
+brew "ripgrep"
+brew "fd"
+brew "fzf"
+brew "bat"
+brew "eza"
+brew "zoxide"
+brew "starship"
+brew "tmux"
+brew "neovim"
+brew "htop"
+brew "btop"
+brew "tree"
+brew "less"
+brew "unzip"
+brew "zip"
+
+# Shell
+brew "bash"
+brew "zsh"
+brew "fish"
+
+# Containers / VMs
+brew "lima"
+brew "colima"
+
+# Languages / runtimes
+brew "node"
+brew "python"
+brew "go"
+brew "rust"
+brew "bun"
+brew "deno"
+
+# Agentic / AI CLI tools
+brew "ollama"
+brew "aider"
+cask "claude"
+brew "gemini-cli"
+
+# Dev tools
+brew "gh"
+brew "lazygit"
+brew "lazydocker"
+brew "delta"
+brew "tig"
+brew "httpie"
+brew "just"
+brew "make"
+brew "cmake"
+brew "pkg-config"
+
+
+# DevOps / Kubernetes
+brew "kubectl"
+brew "kubectx"
+brew "helm"
+brew "k9s"
+brew "stern"
+brew "kustomize"
+brew "terraform"
+brew "ansible"
+brew "awscli"
+brew "azure-cli"
+brew "google-cloud-sdk"
+brew "fluxcd/tap/flux"
+brew "argocd"
+brew "kubestellar"
+
+
+# Rust replacements for coreutils
+brew "ripgrep"
+brew "fd"
+brew "bat"
+brew "eza"
+brew "sd"
+brew "procs"
+brew "dust"
+brew "duf"
+brew "tokei"
+brew "hyperfine"
+brew "bottom"
+brew "git-delta"
+brew "zoxide"
+brew "starship"
+brew "tealdeer"
+
+brew "atuin"
+
+# Nice extras
+brew "voxtype"
+brew "fastfetch"
+brew "cowsay"
+brew "figlet"
+brew "lolcat"
+brew "tokei"
+brew "duf"
+brew "dust"
+brew "procs"
+brew "gping"
+brew "bandwhich"

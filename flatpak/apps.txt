@@ -1,0 +1,12 @@
+ai.storyteller.photocraft
+com.metrolist.desktop
+com.openai.ChatGPT
+ai.unsloth.studio
+com.google.ChromeDev
+com.discordapp.Discord
+org.kde.krita
+moe.launcher.the-honkers-railway-launcher
+moe.launcher.an-anime-game-launcher
+org.prismlauncher.PrismLauncher
+io.github.alainm23.planify
+it.mijorus.gearlever

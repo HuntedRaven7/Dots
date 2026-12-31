@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  dots-dev:
+    image: ubuntu:24.04
+    container_name: dots-dev
+    tty: true
+    stdin_open: true
+    volumes:
+      - ..:/workspace
+    working_dir: /workspace
+    command: sleep infinity

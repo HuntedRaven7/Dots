@@ -1,0 +1,5 @@
+[theme]
+name = "adwaita"
+
+[keymap]
+prefix = "ctrl-space"
